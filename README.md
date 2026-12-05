@@ -435,7 +435,7 @@ Enable `settings.encryption_at_rest.enabled` only when ready to provision AWS KM
 
 | Name | Source | Version |
 | ---- | ------ | ------- |
-| <a name="module_project"></a> [project](#module\_project) | git::https://github.com/cloudopsworks/terraform-module-mongoatlas-project.git | v1.0.0 |
+| <a name="module_project"></a> [project](#module\_project) | git::https://github.com/cloudopsworks/terraform-module-mongoatlas-project.git | v1.0.5 |
 | <a name="module_tags"></a> [tags](#module\_tags) | cloudopsworks/tags/local | 1.0.10 |
 
 ## Resources
