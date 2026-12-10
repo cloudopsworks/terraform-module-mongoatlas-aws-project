@@ -10,7 +10,7 @@
 data "aws_caller_identity" "current" {}
 
 locals {
-  atlas_region = upper(replace(data.aws_region.current.id, "-", "_"))
+  atlas_region = upper(replace(data.aws_region.current.region, "-", "_"))
 }
 
 data "aws_iam_policy_document" "kms_assume_role" {
