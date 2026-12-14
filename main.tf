@@ -8,7 +8,7 @@
 #
 
 module "project" {
-  source = "git::https://github.com/cloudopsworks/terraform-module-mongoatlas-project.git?ref=v1.0.6"
+  source = "git::https://github.com/cloudopsworks/terraform-module-mongoatlas-project.git?ref=v1.0.7"
 
   is_hub     = var.is_hub
   spoke_def  = var.spoke_def
